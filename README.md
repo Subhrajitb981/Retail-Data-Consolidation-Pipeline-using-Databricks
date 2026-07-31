@@ -1,1 +1,1 @@
-# Retail-Data-Consolidation-Pipeline-using-Databricks
+Designed and deployed a Databricks Lakehouse solution to consolidate data from a corporate acquisition in the retail sector. Extracted and transformed data using Python, Spark, and SQL, storing it on Amazon S3 utilizing a Medallion architecture to support BI dashboards and business analytics.
